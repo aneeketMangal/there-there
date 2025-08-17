@@ -57,7 +57,7 @@ export default function Footer() {
             transition={{ duration: 0.8 }}
           >
             <motion.h3 
-              className="text-4xl font-display font-black mb-6 text-white"
+              className="text-5xl font-display font-bold mb-6 text-white"
               whileHover={{ scale: 1.05 }}
               transition={{ type: "spring", stiffness: 300 }}
             >

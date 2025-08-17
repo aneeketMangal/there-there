@@ -38,7 +38,7 @@ export default function Home() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="relative min-h-screen flex items-center overflow-hidden pt-20">
+      <section className="relative min-h-screen flex items-center overflow-hidden pt-20 mb-20">
         {/* Animated gradient background */}
         <div className="absolute inset-0 gradient-bg"></div>
         
@@ -100,33 +100,18 @@ export default function Home() {
           />
         </div>
         
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full mb-20">
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8 }}
             className="text-left"
           >
-            {/* Small intro text with enhanced animation */}
-            <motion.p 
-              className="text-lg md:text-xl text-white/70 mb-8 font-medium"
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ 
-                duration: 0.8, 
-                delay: 0.2,
-                type: "spring",
-                stiffness: 100
-              }}
-            >
-              It's time to build websites
-            </motion.p>
 
             {/* Large stacked text with improved animations */}
-            <div className="space-y-2 md:space-y-4 mb-12">
+            <div className="space-y-4 md:space-y-6 mb-20">
               <motion.div 
-                className="text-5xl md:text-7xl lg:text-8xl xl:text-9xl font-black leading-none overflow-hidden"
+                className="text-6xl md:text-8xl lg:text-9xl xl:text-[10rem] font-bold leading-none overflow-hidden"
                 initial={{ opacity: 0, x: -100 }}
                 animate={{ opacity: 1, x: 0 }}
                 whileInView={{ opacity: 1, x: 0 }}
@@ -145,7 +130,7 @@ export default function Home() {
               </motion.div>
               
               <motion.div 
-                className="text-5xl md:text-7xl lg:text-8xl xl:text-9xl font-black leading-none overflow-hidden"
+                className="text-6xl md:text-8xl lg:text-9xl xl:text-[10rem] font-bold leading-none overflow-hidden"
                 initial={{ opacity: 0, x: -100 }}
                 animate={{ opacity: 1, x: 0 }}
                 whileInView={{ opacity: 1, x: 0 }}
@@ -160,11 +145,11 @@ export default function Home() {
                   stiffness: 80
                 }}
               >
-                <span className="text-white font-bold hover:text-white/90 transition-colors duration-500">SaaS platforms.</span>
+                <span className="text-white font-semibold hover:text-white/90 transition-colors duration-500">SaaS platforms.</span>
               </motion.div>
               
               <motion.div 
-                className="text-5xl md:text-7xl lg:text-8xl xl:text-9xl font-black leading-none overflow-hidden"
+                className="text-6xl md:text-8xl lg:text-9xl xl:text-[10rem] font-bold leading-none overflow-hidden"
                 initial={{ opacity: 0, x: -100 }}
                 animate={{ opacity: 1, x: 0 }}
                 whileInView={{ opacity: 1, x: 0 }}
@@ -183,7 +168,7 @@ export default function Home() {
               </motion.div>
               
               <motion.div 
-                className="text-5xl md:text-7xl lg:text-8xl xl:text-9xl font-black leading-none overflow-hidden"
+                className="text-6xl md:text-8xl lg:text-9xl xl:text-[10rem] font-bold leading-none overflow-hidden"
                 initial={{ opacity: 0, x: -100 }}
                 animate={{ opacity: 1, x: 0 }}
                 whileInView={{ opacity: 1, x: 0 }}
@@ -202,7 +187,7 @@ export default function Home() {
               </motion.div>
               
               <motion.div 
-                className="text-5xl md:text-7xl lg:text-8xl xl:text-9xl font-black leading-none overflow-hidden"
+                className="text-6xl md:text-8xl lg:text-9xl xl:text-[10rem] font-bold leading-none overflow-hidden"
                 initial={{ opacity: 0, x: -100 }}
                 animate={{ opacity: 1, x: 0 }}
                 whileInView={{ opacity: 1, x: 0 }}
@@ -218,13 +203,13 @@ export default function Home() {
                 }}
               >
                 <span className="gradient-text bg-gradient-to-r from-yellow-200 via-pink-200 to-cyan-200 bg-clip-text text-transparent hover:from-yellow-300 hover:via-pink-300 hover:to-cyan-300 transition-all duration-500">
-                  Really everything.
+                  Websitesssssss.
                 </span>
               </motion.div>
             </div>
             
             <motion.div 
-              className="flex flex-col sm:flex-row gap-6 mb-16"
+              className="flex flex-col sm:flex-row gap-6 mb-20"
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -293,7 +278,7 @@ export default function Home() {
                   className="glass-dark rounded-2xl p-6 text-center transition-all duration-300 cursor-pointer"
                 >
                   <motion.div 
-                    className="text-3xl md:text-4xl font-black text-white mb-2"
+                    className="text-4xl md:text-5xl font-bold text-white mb-2"
                     whileHover={{ scale: 1.1 }}
                     transition={{ type: "spring", stiffness: 300 }}
                   >
@@ -320,7 +305,7 @@ export default function Home() {
             viewport={{ once: true }}
             className="text-center mb-20"
           >
-            <h2 className="text-5xl md:text-6xl font-display font-black text-gray-900 mb-6">
+            <h2 className="text-6xl md:text-7xl font-display font-bold text-gray-900 mb-8">
               Why Choose{' '}
               <span className="gradient-text bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">
                 Nirman?
@@ -357,38 +342,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-32 relative overflow-hidden">
-        {/* Dark gradient background */}
-        <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-purple-900 to-gray-900"></div>
-        
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            viewport={{ once: true }}
-          >
-            <h2 className="text-5xl md:text-6xl font-display font-black text-white mb-8">
-              Ready to Transform Your{' '}
-              <span className="gradient-text bg-gradient-to-r from-yellow-400 via-pink-400 to-cyan-400 bg-clip-text text-transparent">
-                Web Presence?
-              </span>
-            </h2>
-            <p className="text-xl text-white/80 mb-12 max-w-2xl mx-auto leading-relaxed">
-              Join the businesses that trust Nirman for fast, affordable, and high-quality web development.
-            </p>
-            <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.98 }}>
-              <Link
-                href="/contact"
-                className="btn-primary shadow-glow text-lg px-12 py-5"
-              >
-                Start Your Project Today
-              </Link>
-            </motion.div>
-          </motion.div>
-        </div>
-      </section>
+      
     </div>
   )
 }
